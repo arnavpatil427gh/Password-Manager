@@ -5,6 +5,11 @@ A local, offline password generator and manager with a clean desktop GUI inspire
 > **Disclaimer:** This is a learning/hobby project and has not been independently audited. For critical accounts, consider an established, audited password manager.
 
 <!-- Add a screenshot here, e.g. ![LocalVault screenshot](screenshots/main.png) -->
+<img width="2880" height="1800" alt="Screenshot (13)" src="https://github.com/user-attachments/assets/78ac60a7-044f-4f17-b374-1c7990c0c98e" />
+<img width="2880" height="1800" alt="Screenshot (14)" src="https://github.com/user-attachments/assets/49ef44cb-54d3-41fd-ad00-ac032f35f793" />
+<img width="2880" height="1800" alt="Screenshot (16)" src="https://github.com/user-attachments/assets/a019ceee-1529-4624-97bb-5df46a4b518f" />
+<img width="2880" height="1800" alt="Screenshot (15)" src="https://github.com/user-attachments/assets/0b4c8cdd-419f-4554-aa3a-fa4e653bcad9" />
+
 
 ## Features
 
